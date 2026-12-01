@@ -25,7 +25,7 @@ For a complete and up-to-date publication list, please see my [Google Scholar](h
 **Spiking Neural Networks Predict Trial-level Fission Illusion from EEG Time-frequency Dynamics**  
 Haoping Yang\*, Jiaxin Wang\*, **Boxuan Zhang**, Ye Mao, Lizhong Chi†, Kuan Tao†  
 *Journal of Science in Sport and Exercise*, 2026  
-Accepted
+[Paper](https://doi.org/10.1007/s42978-026-00425-4)  
 
 ---
 
