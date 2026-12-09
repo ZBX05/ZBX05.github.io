@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a 3rd-year Master student at Beijing Sport University, supervised by Prof. [Kuan Tao](https://sse.bsu.edu.cn/szdw/ydgzjsjxtd/0318c6d01b014a25a059dac81375da82.htm) and Prof. [Zhen Xu](https://msm.bjut.edu.cn/info/1088/2579.htm). My research interests include brain-inspired AI, AI4Sports, and biomedical AI.
+I'm a 3rd-year Master student at Beijing Sport University, supervised by Prof. [Kuan Tao](https://sse.bsu.edu.cn/szdw/ydgzjsjxtd/72df54b68ab2454b881fdd6d453e8b99.htm) and Prof. [Zhen Xu](https://msm.bjut.edu.cn/info/1088/2579.htm). My research interests include brain-inspired AI, AI4Sports, and biomedical AI.
 
 Education
 ======
